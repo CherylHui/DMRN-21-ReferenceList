@@ -13,7 +13,7 @@ School of Computing, Goldsmiths, University of London
 
 * **The Gap:** Existing approaches to evaluating cross-disability joint musical action—such as self-reporting and observational frameworks—offer valuable insights, but rely on verbal articulation or overt motor cues that can obscure covert engagement in players with atypical motor control (e.g., Cerebral Palsy).
 * **The Proposal:** Extending the existing sub-10ms modular ADMI—the *Joy of Sound* music system (Hui & Hartono, 2026), I propose combining EMI-shielded, 5GHz Wi-Fi 6 hardware and background IML scaffolding with a multi-user Pi-hub biosensing architecture adapted from the Hamilton Lab (Institute of Cognitive Neuroscience, UCL).
-* **The Probe:** Drawing on the *"instruments as probes"* paradigm (Tahiroğlu et al., 2020), the system functions simultaneously as an instrument and scientific probe—preserving expressive agency while offering a complementary, motor-agnostic lens to quantify real-time interpersonal coupling via HRV (DTW) and respiratory cross-correlation.
+* **The Probe:** Drawing on the *"instruments as probes"* paradigm (Tahiroğlu et al., 2020), the system functions simultaneously as an instrument and scientific probe, preserving expressive agency while offering a complementary, motor-agnostic lens to quantify real-time interpersonal coupling via HRV (DTW) and respiratory cross-correlation.
 
 ---
 
